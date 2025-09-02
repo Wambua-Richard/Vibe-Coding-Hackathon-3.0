@@ -1,0 +1,66 @@
+:root {
+    --bg: #0f172a;
+    --panel: #111827;
+    --text: #e5e7eb;
+    --muted: #9ca3af;
+    --accent: #22d3ee;
+    --card-front: #1f2937;
+    --card-back: #0ea5e9;
+    --shadow: rgba(0,0,0,0.25);
+  }
+  
+  * { box-sizing: border-box; }
+  
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+    background: radial-gradient(80% 60% at 50% -10%, #1e293b 0%, var(--bg) 50%, #0b1220 100%);
+    color: var(--text);
+  }
+  
+  .header, .footer {
+    text-align: center;
+    padding: 1.5rem 1rem;
+  }
+  
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1rem 2rem;
+  }
+  
+  .panel {
+    background: linear-gradient(180deg, var(--panel), #0b1220);
+    border: 1px solid #1f2937;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px var(--shadow);
+    padding: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  textarea#notes {
+    width: 100%;
+    background: #0b1220;
+    color: var(--text);
+    border: 1px solid #1f2937;
+    border-radius: 8px;
+    padding: 0.75rem;
+    outline: none;
+  }
+  
+  textarea#notes:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.2);
+  }
+  
+  .actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+    flex-wrap: wrap;
+  }
+  
+  button {
+    background: linear-gradient(90deg, #06b6d4, #3b82f6);
+    border: none;
+  

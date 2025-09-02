@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>AI Study Buddy — Flashcards</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>AI Study Buddy</h1>
+    <p>Paste notes, auto-generate Q&A flashcards, flip to reveal answers, and save for reuse.</p>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h2>Paste your study notes</h2>
+      <textarea id="notes" rows="10" placeholder="Paste or type your notes here..."></textarea>
+      <div class="actions">
+        <button id="generateBtn">Generate 5 Flashcards</button>
+        <button id="saveBtn" disabled>Save Flashcards</button>
+      </div>
+      <div id="status" class="status" aria-live="polite"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Flashcards</h2>
+      <div id="cards" class="cards"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Previously saved</h2>
+      <div class="actions">
+        <input id="hashFilter" placeholder="Optional source hash..." />
+        <button id="loadSavedBtn">Load Saved</button>
+      </div>
+      <div id="saved" class="cards"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Built with HTML5, CSS3, JS, Flask, MySQL, and Hugging Face.</small>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
